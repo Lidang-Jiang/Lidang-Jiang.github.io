@@ -64,6 +64,40 @@ for (const path of ['/projects', '/projects/ai-infra']) {
   })
 }
 
+for (const settings of [
+  { width: 375, size: 44, lang: 'en', theme: 'light' },
+  { width: 1024, size: 56, lang: 'zh', theme: 'dark' },
+]) {
+  test(`${settings.lang} ${settings.width}px 所有缩略图可解码且标题完整可见`, async ({ page }) => {
+    await page.setViewportSize({ width: settings.width, height: 900 })
+    await page.addInitScript(({ lang, theme }) => {
+      localStorage.setItem('lang', lang)
+      localStorage.setItem('theme', theme)
+    }, settings)
+    await page.goto('/projects')
+    await expect(page.locator('html')).toHaveAttribute('lang', settings.lang === 'zh' ? 'zh-CN' : 'en')
+
+    const cards = page.locator('article:has(h3[id^="project-title-"])')
+    await expect(cards.first()).toBeVisible()
+    await expect(cards.locator('img')).toHaveCount(await cards.count())
+    const failures = await cards.evaluateAll(async (articles, size) => {
+      const results = await Promise.all(articles.map(async (article) => {
+        const image = article.querySelector('img')!
+        const title = article.querySelector('h3')!
+        image.loading = 'eager'
+        await image.decode()
+        const box = image.getBoundingClientRect()
+        const heading = title.getBoundingClientRect()
+        const fits = box.width === size && box.height === size && box.right <= heading.left
+          && title.scrollWidth <= title.clientWidth && heading.right <= article.getBoundingClientRect().right
+        return fits ? null : title.textContent
+      }))
+      return results.filter(Boolean)
+    }, settings.size)
+    expect(failures).toEqual([])
+  })
+}
+
 test('分类直链静态生成完整时间线，无需 JavaScript', async ({ browser, baseURL }) => {
   const context = await browser.newContext({ javaScriptEnabled: false, baseURL })
   try {

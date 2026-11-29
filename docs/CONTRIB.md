@@ -80,6 +80,8 @@ bash "$HOME/.cache/lidang-website-citations/run-citation-schedule.sh"
 
 项目数据位于 `src/data/projects/`，由 `src/data/projects.ts` 汇总。每个项目的 `id` 必须在全量数据中唯一；它同时用于列表标识和详情区域的无障碍关联。
 
+每项用 `thumbnail.src` 指向 `public/images/projects/` 中随站点发布的图片（网址从 `/images/projects/` 开始），并在素材同目录的 `SOURCES.md` 记录来源。官方 Logo 选用 `fit: 'contain'`，按主体裁好的照片、截图和全幅插画选用 `fit: 'cover'`。挑图时以手机端 44 像素的实际显示尺寸检查辨识度。
+
 `period` 是唯一日期来源，支持 `YYYY.MM.DD`、年月／日期区间，以及 `2026.10 — Present` 这样的进行中周期。中文页面将 `Present` 显示为“至今”。时间线规则如下：
 
 - 进行中项目单独置顶，组内按开始日期倒序。

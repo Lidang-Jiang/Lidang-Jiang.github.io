@@ -82,9 +82,21 @@ const category = computed(() => PROJECT_CATEGORY_NAV_ITEMS.find(
         </div>
       </div>
 
-      <h3 :id="titleId" class="break-words text-xl font-semibold leading-snug tracking-[-0.025em] text-ink sm:text-2xl">
-        {{ title }}
-      </h3>
+      <div class="flex items-center gap-3 sm:gap-4">
+        <img
+          :src="project.thumbnail.src"
+          alt=""
+          width="56"
+          height="56"
+          loading="lazy"
+          decoding="async"
+          class="size-11 shrink-0 rounded-xl border border-line bg-artwork sm:size-14"
+          :class="project.thumbnail.fit === 'contain' ? 'object-contain p-1' : 'object-cover'"
+        />
+        <h3 :id="titleId" class="min-w-0 wrap-anywhere text-xl font-semibold leading-snug tracking-[-0.025em] text-ink sm:text-2xl">
+          {{ title }}
+        </h3>
+      </div>
 
       <p v-if="module" class="mt-3 text-sm font-medium leading-relaxed text-ink">
         {{ module }}

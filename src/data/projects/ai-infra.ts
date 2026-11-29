@@ -5,6 +5,7 @@ import { PROJECT_CATEGORIES } from '@/utils/project-groups'
 export const aiInfraProjects: Project[] = [
   {
     id: 13,
+    thumbnail: { src: '/images/projects/ai-infra/vllm-kunlun.webp', fit: 'contain' },
     title: {
       en: 'vLLM-Kunlun (Baidu Kunlun Chip Inference Framework)',
       zh: 'vLLM-Kunlun（百度昆仑芯大模型推理框架）',
@@ -54,6 +55,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 35,
+    thumbnail: { src: '/images/projects/ai-infra/funasr.webp', fit: 'contain' },
     title: {
       en: 'FunASR',
       zh: 'FunASR',
@@ -89,6 +91,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 36,
+    thumbnail: { src: '/images/projects/ai-infra/vllm.webp', fit: 'contain' },
     title: {
       en: 'vLLM',
       zh: 'vLLM',
@@ -122,6 +125,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 34,
+    thumbnail: { src: '/images/projects/ai-infra/openclaw.webp', fit: 'contain' },
     title: {
       en: 'OpenClaw',
       zh: 'OpenClaw',
@@ -160,6 +164,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 29,
+    thumbnail: { src: '/images/projects/ai-infra/executorch.webp', fit: 'contain' },
     title: {
       en: 'ExecuTorch',
       zh: 'ExecuTorch',
@@ -197,6 +202,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 25,
+    thumbnail: { src: '/images/projects/ai-infra/litserve.webp', fit: 'cover' },
     title: {
       en: 'LitServe',
       zh: 'LitServe',
@@ -235,6 +241,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 30,
+    thumbnail: { src: '/images/projects/ai-infra/olive.webp', fit: 'contain' },
     title: {
       en: 'Olive',
       zh: 'Olive',
@@ -264,6 +271,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 31,
+    thumbnail: { src: '/images/projects/ai-infra/anomalib.webp', fit: 'contain' },
     title: {
       en: 'anomalib',
       zh: 'anomalib',
@@ -301,6 +309,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 28,
+    thumbnail: { src: '/images/projects/ai-infra/pytorch-ao.webp', fit: 'contain' },
     title: {
       en: 'PyTorch AO',
       zh: 'PyTorch AO',
@@ -330,6 +339,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 14,
+    thumbnail: { src: '/images/projects/ai-infra/sglang.webp', fit: 'contain' },
     title: {
       en: 'SGLang',
       zh: 'SGLang',
@@ -368,6 +378,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 15,
+    thumbnail: { src: '/images/projects/ai-infra/rllm.webp', fit: 'contain' },
     title: {
       en: 'RLLM',
       zh: 'RLLM',
@@ -397,6 +408,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 16,
+    thumbnail: { src: '/images/projects/ai-infra/vllm-omni.webp', fit: 'contain' },
     title: {
       en: 'vLLM-Omni',
       zh: 'vLLM-Omni',
@@ -435,6 +447,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 17,
+    thumbnail: { src: '/images/projects/ai-infra/openrlhf.webp', fit: 'contain' },
     title: {
       en: 'OpenRLHF',
       zh: 'OpenRLHF',
@@ -464,6 +477,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 26,
+    thumbnail: { src: '/images/projects/ai-infra/aiak-deployment.svg', fit: 'cover' },
     title: {
       en: 'Baidu AIAK-SGLang DeepSeek / GLM5 PD Deployment',
       zh: '百度 AIAK-SGLang DeepSeek / GLM5 PD 分离部署',
@@ -508,6 +522,7 @@ export const aiInfraProjects: Project[] = [
   },
   {
     id: 18,
+    thumbnail: { src: '/images/projects/ai-infra/transformers.webp', fit: 'contain' },
     title: {
       en: 'Transformers',
       zh: 'Transformers',

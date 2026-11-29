@@ -4,6 +4,7 @@ import { PROJECT_CATEGORIES } from '@/utils/project-groups'
 export const webProjects: Project[] = [
   {
     id: 12,
+    thumbnail: { src: '/images/projects/web/researcher.webp', fit: 'cover' },
     title: {
       en: 'University Researcher Profile System',
       zh: '高校科研人员个人信息展示系统',
@@ -56,6 +57,7 @@ export const webProjects: Project[] = [
   },
   {
     id: 10,
+    thumbnail: { src: '/images/projects/web/hotline.webp', fit: 'cover' },
     title: {
       en: 'Haikou 12345 Intelligent Report System V1.0',
       zh: '海口12345智能报告系统 V1.0',
@@ -92,6 +94,7 @@ export const webProjects: Project[] = [
   },
   {
     id: 11,
+    thumbnail: { src: '/images/projects/web/enterprise.webp', fit: 'cover' },
     title: {
       en: 'Government-Enterprise Platform (V2 / V3.1)',
       zh: '干企万户平台（V2 / V3.1）',
@@ -128,6 +131,7 @@ export const webProjects: Project[] = [
   },
   {
     id: 9,
+    thumbnail: { src: '/images/projects/web/hospital.webp', fit: 'cover' },
     title: {
       en: '928 Hospital Model Command System V2.0',
       zh: '928医院-模型化指挥系统V2.0',
@@ -164,6 +168,7 @@ export const webProjects: Project[] = [
   },
   {
     id: 8,
+    thumbnail: { src: '/images/projects/web/risk.webp', fit: 'cover' },
     title: {
       en: 'Risk Monitoring and Early Warning System Common Service Platform V1.0.1',
       zh: '风险监测预警体系共性服务平台系统V1.0.1',
@@ -200,6 +205,7 @@ export const webProjects: Project[] = [
   },
   {
     id: 42,
+    thumbnail: { src: '/images/projects/web/memorial.webp', fit: 'cover' },
     title: {
       en: 'Red Detachment of Women Memorial Park Digital Platform (V1.0 / V1.2.0)',
       zh: '红色娘子军纪念园数字化平台（V1.0 / V1.2.0）',
@@ -236,6 +242,7 @@ export const webProjects: Project[] = [
   },
   {
     id: 5,
+    thumbnail: { src: '/images/projects/web/approval.webp', fit: 'cover' },
     title: {
       en: 'Project Platform Management System V2.6',
       zh: '项目平台管理系统 V2.6',
@@ -266,6 +273,7 @@ export const webProjects: Project[] = [
   },
   {
     id: 4,
+    thumbnail: { src: '/images/projects/web/campus.webp', fit: 'cover' },
     title: {
       en: 'Digital Campus System V2.0.5',
       zh: '数字校园系统 V2.0.5',
@@ -302,6 +310,7 @@ export const webProjects: Project[] = [
   },
   {
     id: 2,
+    thumbnail: { src: '/images/projects/web/fleet.webp', fit: 'cover' },
     title: {
       en: 'Project Operation Management Platform V2.5',
       zh: '项目经营管理平台 V2.5',
@@ -338,6 +347,7 @@ export const webProjects: Project[] = [
   },
   {
     id: 1,
+    thumbnail: { src: '/images/projects/web/knowledge.webp', fit: 'cover' },
     title: {
       en: 'Haikou Police Administrative Knowledge Base',
       zh: '海口公安政务知识库',

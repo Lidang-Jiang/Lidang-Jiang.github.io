@@ -56,6 +56,32 @@ describe('项目页面路由与静态首屏', () => {
     }
   })
 
+  it('每个项目引用的缩略图都随站点发布', () => {
+    const files = Object.keys(import.meta.glob('/public/images/projects/**/*.{png,jpg,jpeg,svg,webp}'))
+    for (const project of projects) {
+      const { src } = project.thumbnail
+      expect(files).toContain(`/public${src}`)
+    }
+  })
+
+  it.each(['/projects', ...PROJECT_CATEGORY_NAV_ITEMS.map(({ slug }) => `/projects/${slug}`)])(
+    '%s 静态生成的每张项目卡都包含自己的本地缩略图',
+    async (path) => {
+      const { html } = await renderProjects(path)
+      const cards = html.match(/<article\b[^>]*>[\s\S]*?<\/article>/g) ?? []
+
+      expect(cards.length).toBeGreaterThan(0)
+      for (const card of cards) {
+        const [id] = projectIds(card)
+        const project = projects.find((entry) => entry.id === id)!
+        const images = card.match(/<img\b[^>]*>/g) ?? []
+        expect(images, project.title.en).toHaveLength(1)
+        expect(images[0]).toContain(`src="${project.thumbnail.src}"`)
+        expect(images[0]).toContain('alt=""')
+      }
+    },
+  )
+
   it.each(PROJECT_CATEGORY_NAV_ITEMS)('$slug 直链仅显示该分类的完整时间线并按时间排序', async ({ slug }) => {
     const { html, router } = await renderProjects(`/projects/${slug}`)
     const group = getProjectGroupBySlug(projects, slug)!

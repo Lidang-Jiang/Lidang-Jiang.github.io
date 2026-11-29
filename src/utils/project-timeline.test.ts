@@ -12,6 +12,7 @@ function project(id: number, period: string): Project {
   return {
     id,
     period,
+    thumbnail: { src: '/images/example.svg', fit: 'contain' },
     title: { en: `Project ${id}`, zh: `项目 ${id}` },
     background: { en: 'Description', zh: '简介' },
     contributions: { en: [], zh: [] },

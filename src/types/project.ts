@@ -5,6 +5,10 @@ export interface ProjectPullRequest {
 
 export interface Project {
   id: number
+  thumbnail: {
+    src: string
+    fit: 'contain' | 'cover'
+  }
   title: {
     en: string
     zh: string

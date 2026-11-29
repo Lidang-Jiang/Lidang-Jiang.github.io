@@ -9,6 +9,8 @@
   --color-line: var(--site-line);
   --color-accent: var(--site-accent);
   --color-accent-soft: var(--site-accent-soft);
+  /* 官方标识在两种主题下均使用浅色衬底，保留原品牌色。 */
+  --color-artwork: #ffffff;
   --shadow-soft: var(--site-shadow);
 }
 

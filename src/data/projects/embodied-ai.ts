@@ -5,6 +5,7 @@ import { PROJECT_CATEGORIES } from '@/utils/project-groups'
 export const embodiedAiProjects: Project[] = [
   {
     id: 38,
+    thumbnail: { src: '/images/projects/embodied-ai/ros2.webp', fit: 'contain' },
     title: {
       en: 'rclcpp',
       zh: 'rclcpp',
@@ -38,6 +39,7 @@ export const embodiedAiProjects: Project[] = [
   },
   {
     id: 37,
+    thumbnail: { src: '/images/projects/embodied-ai/launch-ros.webp', fit: 'cover' },
     title: {
       en: 'Launch ROS',
       zh: 'launch_ros',
@@ -71,6 +73,7 @@ export const embodiedAiProjects: Project[] = [
   },
   {
     id: 32,
+    thumbnail: { src: '/images/projects/embodied-ai/gymnasium.webp', fit: 'cover' },
     title: {
       en: 'Gymnasium',
       zh: 'Gymnasium',
@@ -102,6 +105,7 @@ export const embodiedAiProjects: Project[] = [
   },
   {
     id: 27,
+    thumbnail: { src: '/images/projects/embodied-ai/highwayenv.webp', fit: 'cover' },
     title: {
       en: 'HighwayEnv',
       zh: 'HighwayEnv',
@@ -144,6 +148,7 @@ export const embodiedAiProjects: Project[] = [
   },
   {
     id: 19,
+    thumbnail: { src: '/images/projects/embodied-ai/genesis.webp', fit: 'cover' },
     title: {
       en: 'Genesis',
       zh: 'Genesis',
@@ -186,6 +191,7 @@ export const embodiedAiProjects: Project[] = [
   },
   {
     id: 20,
+    thumbnail: { src: '/images/projects/embodied-ai/torchrl.webp', fit: 'contain' },
     title: {
       en: 'PyTorch RL',
       zh: 'PyTorch RL',
@@ -215,6 +221,7 @@ export const embodiedAiProjects: Project[] = [
   },
   {
     id: 21,
+    thumbnail: { src: '/images/projects/embodied-ai/maniskill.webp', fit: 'cover' },
     title: {
       en: 'ManiSkill',
       zh: 'ManiSkill',

@@ -5,6 +5,7 @@ import { PROJECT_CATEGORIES } from '@/utils/project-groups'
 export const systemsEngineeringProjects: Project[] = [
   {
     id: 40,
+    thumbnail: { src: '/images/projects/systems-engineering/rp3-graphics.svg', fit: 'cover' },
     title: {
       en: 'RP3 Lightweight Intelligence Requirements Delivery',
       zh: 'RP3轻智能需求交付',
@@ -57,6 +58,7 @@ export const systemsEngineeringProjects: Project[] = [
   },
   {
     id: 41,
+    thumbnail: { src: '/images/projects/systems-engineering/openharmony.webp', fit: 'contain' },
     title: {
       en: 'OpenHarmony Ability Lite: CMSIS-RTOS2 Migration and LTS Backport',
       zh: 'OpenHarmony Ability Lite：CMSIS-RTOS2 适配与 LTS 回移',
@@ -110,6 +112,7 @@ export const systemsEngineeringProjects: Project[] = [
   },
   {
     id: 39,
+    thumbnail: { src: '/images/projects/systems-engineering/kubernetes.svg', fit: 'contain' },
     title: {
       en: 'Kubernetes',
       zh: 'Kubernetes',
@@ -154,6 +157,7 @@ export const systemsEngineeringProjects: Project[] = [
   },
   {
     id: 33,
+    thumbnail: { src: '/images/projects/systems-engineering/crawlee.svg', fit: 'contain' },
     title: {
       en: 'crawlee-python',
       zh: 'crawlee-python',
@@ -185,6 +189,7 @@ export const systemsEngineeringProjects: Project[] = [
   },
   {
     id: 22,
+    thumbnail: { src: '/images/projects/systems-engineering/opcua-asyncio.svg', fit: 'cover' },
     title: {
       en: 'opcua-asyncio',
       zh: 'opcua-asyncio',
@@ -225,6 +230,7 @@ export const systemsEngineeringProjects: Project[] = [
   },
   {
     id: 23,
+    thumbnail: { src: '/images/projects/systems-engineering/docker-compose.webp', fit: 'contain' },
     title: {
       en: 'Docker Compose',
       zh: 'Docker Compose',
@@ -254,6 +260,7 @@ export const systemsEngineeringProjects: Project[] = [
   },
   {
     id: 24,
+    thumbnail: { src: '/images/projects/systems-engineering/ecc.webp', fit: 'contain' },
     title: {
       en: 'Everything Claude Code',
       zh: 'Everything Claude Code',
